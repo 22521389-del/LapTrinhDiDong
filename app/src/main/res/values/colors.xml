@@ -6,4 +6,5 @@
     <color name="light_gray">#E0E0E0</color>
     <color name="gray">#9E9E9E</color>
     <color name="light_blue">#EDF2FD</color>
+    <color name="yellow_star">#FFC107</color>
 </resources>
