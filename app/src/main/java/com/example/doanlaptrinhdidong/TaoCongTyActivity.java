@@ -1,6 +1,8 @@
 package com.example.doanlaptrinhdidong;
 
 import android.os.Bundle;
+import android.widget.ImageButton;
+import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
@@ -11,11 +13,25 @@ import com.google.android.material.tabs.TabLayout;
 public class TaoCongTyActivity extends AppCompatActivity {
 
     private TabLayout tabLayout;
+    private TextView tvHeaderTitle;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_taocongty);
+
+        tvHeaderTitle = findViewById(R.id.tv_header_title);
+
+        String title = getIntent().getStringExtra("EXTRA_TITLE");
+
+        if (title != null && !title.isEmpty()) {
+            tvHeaderTitle.setText(title);
+        }
+
+        ImageButton btnBack = findViewById(R.id.btnBack);
+        btnBack.setOnClickListener(v -> {
+            finish();
+        });
 
         tabLayout = findViewById(R.id.tabLayout);
 
@@ -51,6 +67,7 @@ public class TaoCongTyActivity extends AppCompatActivity {
 
     // Hàm thay fragment trong FrameLayout
     private void replaceFragment(Fragment fragment) {
+        // (Sau này khi có database, sẽ truyền ID vào đây)
         FragmentTransaction transaction = getSupportFragmentManager().beginTransaction();
         transaction.replace(R.id.frameLayoutThongTin, fragment);
         transaction.commit();

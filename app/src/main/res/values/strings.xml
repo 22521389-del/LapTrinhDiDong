@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">DoAnLapTrinhDiDong</string>
     <string name="back">Quay lại</string>
-    <string name="tao_cong_ty">Tạo Công ty</string>
-    <string name="thong_tin_cong_ty">Thông tin Công ty</string>
+    <string name="tao_cong_ty">Tạo công ty</string>
+    <string name="thong_tin_cong_ty">Thông tin công ty</string>
     <string name="thong_tin_khac">Thông tin khác</string>
     <string name="ten_cong_ty">Tên công ty</string>
     <string name="trang_thai">Trạng thái</string>
@@ -66,4 +66,25 @@
     <string name="cd_back_button">Quay lại</string>
     <string name="cd_filter_button">Nút lọc</string>
     <string name="them_moi_to_chuc">Thêm mới tổ chức</string>
+    <string name="tong_quan_cong_ty">Tổng quan công ty</string>
+    <string name="lua_chon_hanh_dong">Lựa chọn hành động</string>
+    <string name="ghim">Ghim</string>
+    <string name="xem_tong_quan">Xem tổng quan</string>
+    <string name="them_hoat_dong">Thêm hoạt động</string>
+    <string name="chinh_sua">Chỉnh sửa</string>
+    <string name="xoa">Xóa</string>
+    <string name="nam_nay">Năm nay</string>
+    <string name="thong_tin_he_thong">Thông tin hệ thống</string>
+    <string name="ngay_tao">Ngày tạo</string>
+    <string name="ngay_sua">Ngày sửa</string>
+    <string name="tao_boi">Tạo bởi</string>
+    <string name="cuoc_goi">Cuộc gọi</string>
+    <string name="cuoc_hop">Cuộc họp</string>
+    <string name="cong_viec">Công việc</string>
+    <string name="hoat_dong_da_len_lich">Hoạt động đã lên lịch</string>
+    <string name="binh_luan">Bình luận</string>
+    <string name="them_binh_luan">Thêm bình luận</string>
+    <string name="chi_tiet_to_chuc">Chi tiết tổ chức</string>
+    <string name="nguoi_tao">Người tạo</string>
+    <string name="nguoi_phu_trach">Người phụ trách</string>
 </resources>
